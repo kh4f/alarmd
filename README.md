@@ -23,4 +23,4 @@ Run `Alarmd.exe` to open the interactive menu:
 - **Set threshold** — change the temperature (°C) that triggers alerts
 - **Enable autostart** — launch the daemon automatically on Windows startup
 
-The threshold is stored in `config.json` next to the executable (created automatically; default is `50`).
+The threshold is stored in `config.json` next to the executable (created automatically; default is `85`).

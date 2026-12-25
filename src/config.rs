@@ -9,7 +9,7 @@ pub struct Config {
 
 impl Default for Config {
     fn default() -> Self {
-        Self { threshold: 50 }
+        Self { threshold: 85 }
     }
 }
 
