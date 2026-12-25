@@ -4,20 +4,16 @@ on:
   push:
     tags: v*.*.*
 
-env:
-  BIN_NAME: Alarmd
-  PLATFORM: windows-x64
-  TAG: ${{ github.ref_name }}
-
-defaults:
-  run:
-    shell: bash
-
 jobs:
   cd:
     runs-on: windows-latest
     permissions:
       contents: write
+    env:
+      TAG: ${{ github.ref_name }}
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v7
         with:
@@ -39,9 +35,9 @@ jobs:
       - run: |
           REPO=${{ github.event.repository.name }}
           VER=${TAG#v}
-          BIN=target/release/$BIN_NAME.exe
-          OUT=dist/$BIN_NAME
-          ZIP=dist/$REPO-$VER-$PLATFORM.zip
+          BIN=target/release/Alarmd.exe
+          OUT=dist/Alarmd
+          ZIP=dist/$REPO-$VER-windows-x64.zip
 
           mkdir -p $OUT
           cp $BIN $OUT
