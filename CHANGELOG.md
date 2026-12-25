@@ -1,61 +1,61 @@
 # Changelog
 
-## &ensp; [` 📦 v4.0.4  `](https://github.com/kh4f/amdlert/compare/v4.0.3...v4.0.4)
+## &ensp; [` 📦 v4.0.4  `](https://github.com/kh4f/alarmd/compare/v4.0.3...v4.0.4)
 
 ### &emsp; 🎨 Style
-- **Simplified GPU name in menu header**: removed the redundant `GPU (` … `)` wrapper so the GPU name is displayed directly. [🡥](https://github.com/kh4f/amdlert/commit/ca134ce)
+- **Simplified GPU name in menu header**: removed the redundant `GPU (` … `)` wrapper so the GPU name is displayed directly. [🡥](https://github.com/kh4f/alarmd/commit/ca134ce)
 
-##### &emsp;&emsp; [Commit log](https://github.com/kh4f/amdlert/compare/v4.0.3...v4.0.4) &ensp;•&ensp; Aug 23, 2026
+##### &emsp;&emsp; [Commit log](https://github.com/kh4f/alarmd/compare/v4.0.3...v4.0.4) &ensp;•&ensp; Aug 23, 2026
 
 
-## &ensp; [` 📦 v4.0.3  `](https://github.com/kh4f/amdlert/compare/v4.0.2...v4.0.3)
+## &ensp; [` 📦 v4.0.3  `](https://github.com/kh4f/alarmd/compare/v4.0.2...v4.0.3)
 
 ### &emsp; 🩹 Fixes
-- **No console window on autostart (for real this time)**: the app now runs as a GUI-subsystem process, so the daemon no longer flashes a console window when launched from Windows autostart. [🡥](https://github.com/kh4f/amdlert/commit/a9ba87d)
+- **No console window on autostart (for real this time)**: the app now runs as a GUI-subsystem process, so the daemon no longer flashes a console window when launched from Windows autostart. [🡥](https://github.com/kh4f/alarmd/commit/a9ba87d)
 
 ### &emsp; 🎨 Style
-- **Colored status indicators**: replaced emoji status markers with ANSI-colored text. [🡥](https://github.com/kh4f/amdlert/commit/a8ba357)
-- **Consistent console window size**: the CLI now opens with a fixed size (40×15). [🡥](https://github.com/kh4f/amdlert/commit/951ed23)
+- **Colored status indicators**: replaced emoji status markers with ANSI-colored text. [🡥](https://github.com/kh4f/alarmd/commit/a8ba357)
+- **Consistent console window size**: the CLI now opens with a fixed size (40×15). [🡥](https://github.com/kh4f/alarmd/commit/951ed23)
 
-##### &emsp;&emsp; [Commit log](https://github.com/kh4f/amdlert/compare/v4.0.2...v4.0.3) &ensp;•&ensp; Aug 21, 2026
-
-
-## &ensp; [` 📦 v4.0.2  `](https://github.com/kh4f/amdlert/compare/v4.0.1...v4.0.2)
-
-### &emsp; 🩹 Fixes
-- **No console window on autostart**: the daemon now detaches from the console via `FreeConsole`, so starting it with autostart (or from the CLI) no longer flashes or keeps an empty terminal window. [🡥](https://github.com/kh4f/amdlert/commit/f8078cd)
-
-##### &emsp;&emsp; [Commit log](https://github.com/kh4f/amdlert/compare/v4.0.1...v4.0.2) &ensp;•&ensp; Aug 10, 2026
+##### &emsp;&emsp; [Commit log](https://github.com/kh4f/alarmd/compare/v4.0.2...v4.0.3) &ensp;•&ensp; Aug 21, 2026
 
 
-## &ensp; [` 📦 v4.0.1  `](https://github.com/kh4f/amdlert/compare/v4.0.0...v4.0.1)
+## &ensp; [` 📦 v4.0.2  `](https://github.com/kh4f/alarmd/compare/v4.0.1...v4.0.2)
 
 ### &emsp; 🩹 Fixes
-- **Daemon survives closing the terminal**: the daemon is now spawned detached from the console, so it keeps monitoring in the background even after the terminal window is closed, instead of being terminated with it. [🡥](https://github.com/kh4f/amdlert/commit/e4f298b)
+- **No console window on autostart**: the daemon now detaches from the console via `FreeConsole`, so starting it with autostart (or from the CLI) no longer flashes or keeps an empty terminal window. [🡥](https://github.com/kh4f/alarmd/commit/f8078cd)
+
+##### &emsp;&emsp; [Commit log](https://github.com/kh4f/alarmd/compare/v4.0.1...v4.0.2) &ensp;•&ensp; Aug 10, 2026
+
+
+## &ensp; [` 📦 v4.0.1  `](https://github.com/kh4f/alarmd/compare/v4.0.0...v4.0.1)
+
+### &emsp; 🩹 Fixes
+- **Daemon survives closing the terminal**: the daemon is now spawned detached from the console, so it keeps monitoring in the background even after the terminal window is closed, instead of being terminated with it. [🡥](https://github.com/kh4f/alarmd/commit/e4f298b)
 
 ### &emsp; 📦 Distribution
-- **Release zip bundles an `AMDlert/` folder**: the archive now contains a ready-to-move folder with the executable inside, so the whole app can be dropped into `C:/Program Files/` as-is. [🡥](https://github.com/kh4f/amdlert/commit/7931bda)
+- **Release zip bundles an `Alarmd/` folder**: the archive now contains a ready-to-move folder with the executable inside, so the whole app can be dropped into `C:/Program Files/` as-is. [🡥](https://github.com/kh4f/alarmd/commit/7931bda)
 
 ### &emsp; 🎨 Style
-- **Siren emoji in the warning title**: the overheat alert now opens with a 🚨 prefix for extra visibility. [🡥](https://github.com/kh4f/amdlert/commit/3b58795)
+- **Siren emoji in the warning title**: the overheat alert now opens with a 🚨 prefix for extra visibility. [🡥](https://github.com/kh4f/alarmd/commit/3b58795)
 
-##### &emsp;&emsp; [Commit log](https://github.com/kh4f/amdlert/compare/v4.0.0...v4.0.1) &ensp;•&ensp; Aug 9, 2026
+##### &emsp;&emsp; [Commit log](https://github.com/kh4f/alarmd/compare/v4.0.0...v4.0.1) &ensp;•&ensp; Aug 9, 2026
 
 
-## &ensp; [` 📦 v4.0.0  `](https://github.com/kh4f/amdlert/compare/v3.0.2...v4.0.0)
+## &ensp; [` 📦 v4.0.0  `](https://github.com/kh4f/alarmd/compare/v3.0.2...v4.0.0)
 
 ### &emsp; 📢 BREAKING CHANGES
-- **Complete rewrite in Rust**: the app has been fully rewritten from Go to Rust. It now ships as a single `AMDlert.exe` that covers both the interactive CLI and the background daemon — no separate daemon binary anymore. [🡥](https://github.com/kh4f/amdlert/commit/97ce17c)
-- **Config format changed**: settings are now stored in `config.json` instead of the old `config.yml`. [🡥](https://github.com/kh4f/amdlert/commit/30c40c4)
-- **Fan speed alerts removed**: monitoring now focuses on temperature only, keeping the app simpler. [🡥](https://github.com/kh4f/amdlert/commit/6256231)
+- **Complete rewrite in Rust**: the app has been fully rewritten from Go to Rust. It now ships as a single `Alarmd.exe` that covers both the interactive CLI and the background daemon — no separate daemon binary anymore. [🡥](https://github.com/kh4f/alarmd/commit/97ce17c)
+- **Config format changed**: settings are now stored in `config.json` instead of the old `config.yml`. [🡥](https://github.com/kh4f/alarmd/commit/30c40c4)
+- **Fan speed alerts removed**: monitoring now focuses on temperature only, keeping the app simpler. [🡥](https://github.com/kh4f/alarmd/commit/6256231)
 
 ### &emsp; ⚡ Performance
-- **~32× smaller binary and faster startup**: the Rust rewrite combined with a size-optimized release profile (`opt-level = "z"`, LTO, single codegen unit) dramatically shrinks the executable and speeds it up. [🡥](https://github.com/kh4f/amdlert/commit/35419cf)
+- **~32× smaller binary and faster startup**: the Rust rewrite combined with a size-optimized release profile (`opt-level = "z"`, LTO, single codegen unit) dramatically shrinks the executable and speeds it up. [🡥](https://github.com/kh4f/alarmd/commit/35419cf)
 
 ### &emsp; 🎨 Style
-- **Cleaner CLI menu**: the interactive menu was made more concise. [🡥](https://github.com/kh4f/amdlert/commit/f506702)
+- **Cleaner CLI menu**: the interactive menu was made more concise. [🡥](https://github.com/kh4f/alarmd/commit/f506702)
 
-##### &emsp;&emsp; [Commit log](https://github.com/kh4f/amdlert/compare/v3.0.2...v4.0.0) &ensp;•&ensp; Aug 9, 2026
+##### &emsp;&emsp; [Commit log](https://github.com/kh4f/alarmd/compare/v3.0.2...v4.0.0) &ensp;•&ensp; Aug 9, 2026
 
 
 ## &ensp; [` 📦 v3.0.2  `](https://github.com/kh4f/amdalert/compare/v3.0.1...v3.0.2)

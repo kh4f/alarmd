@@ -27,7 +27,7 @@ use crate::{AnyResult, adlx, config};
 
 pub const DAEMON_FLAG: &str = "--daemon";
 pub const STOP_COMMAND: &str = "STOP";
-const PIPE_NAME: PCWSTR = w!(r"\\.\pipe\amdlert");
+const PIPE_NAME: PCWSTR = w!(r"\\.\pipe\alarmd");
 
 pub fn run() -> AnyResult {
     let running = Arc::new(AtomicBool::new(true));
@@ -97,7 +97,7 @@ pub fn send_message(msg: &str) -> AnyResult {
 }
 
 fn show_warning(temp: u32, threshold: u32) {
-    let title = HSTRING::from("🚨 AMDlert");
+    let title = HSTRING::from("🚨 Alarmd");
     let text = HSTRING::from(format!("{temp}°C exceeds {threshold}°C threshold"));
 
     unsafe {

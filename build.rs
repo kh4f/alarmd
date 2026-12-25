@@ -21,8 +21,8 @@ fn main() -> Result<(), Box<dyn Error>> {
     svico::convert(Path::new("assets/icon.svg"), ico_path, &[16, 24, 32, 256])?;
 
     winresource::WindowsResource::new()
-        .set("FileDescription", "AMDlert")
-        .set("ProductName", "AMDlert")
+        .set("FileDescription", "Alarmd")
+        .set("ProductName", "Alarmd")
         .set("LegalCopyright", "Copyright © 2026 kh4f")
         .set_language(0x0409)
         .set_icon(ico_path)

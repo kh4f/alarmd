@@ -3,7 +3,7 @@ lint:
 	cargo clippy -- -D warnings
 
 build action="":
-	{{ if action == "kill" { "taskkill //f //im AMDlert.exe || true" } else { "" } }}
+	{{ if action == "kill" { "taskkill //f //im Alarmd.exe || true" } else { "" } }}
 	cargo build --release
 
 refresh-icons:

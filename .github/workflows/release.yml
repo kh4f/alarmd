@@ -5,7 +5,7 @@ on:
     tags: v*.*.*
 
 env:
-  BIN_NAME: AMDlert
+  BIN_NAME: Alarmd
   PLATFORM: windows-x64
   TAG: ${{ github.ref_name }}
 

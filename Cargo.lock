@@ -18,7 +18,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "amdlert"
+name = "alarmd"
 version = "4.0.4"
 dependencies = [
  "cc",

@@ -32,7 +32,7 @@ use crate::{
     daemon::{self, STOP_COMMAND},
 };
 
-const APP_NAME: PCWSTR = w!("AMDlert");
+const APP_NAME: PCWSTR = w!("Alarmd");
 const RUN_KEY: PCWSTR = w!(r"Software\Microsoft\Windows\CurrentVersion\Run");
 
 pub fn run() -> AnyResult {
@@ -128,7 +128,7 @@ fn print_menu(
 
     print!(
         "\x1B[2J\x1B[H\
-AMDlert v{version}
+Alarmd v{version}
 
 {gpu_name}
   Temperature:  {gpu_temperature}°C
