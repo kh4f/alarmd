@@ -8,7 +8,7 @@
 
 ## 👀 Overview
 
-**Alarmd** /əˈlɑːrmd/ is a lightweight background daemon for Windows that monitors your AMD GPU temperature every 10s and alerts you when it exceeds a configurable threshold.
+**Alarmd** /əˈlɑːrmd/ is a lightweight Windows daemon that alerts you when your AMD GPU temperature exceeds a configurable threshold.
 
 ## 📥 Install
 
