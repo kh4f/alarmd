@@ -1,24 +1,10 @@
-<div align="center">
-	<picture>
-		<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kh4f/alarmd/refs/heads/assets/logo-dark.png">
-		<img alt="logo" src="https://raw.githubusercontent.com/kh4f/alarmd/refs/heads/assets/logo-light.png">
-	</picture>
-	<br>
-	<b>🚨 Overheating Alerts for AMD GPUs</b>
-	<br><br>
-	<p>
-		<a href='https://github.com/kh4f/alarmd/releases'><img alt="release" src="https://img.shields.io/github/v/tag/kh4f/alarmd?style=flat-square&labelColor=F70042&color=EED6FF&label=%F0%9F%8F%B7%EF%B8%8F%20release"></a>&nbsp;
-		<a href="https://github.com/kh4f/alarmd/releases"><img alt="downloads" src="https://img.shields.io/github/downloads/kh4f/alarmd/total?style=flat-square&labelColor=F70042&color=EED6FF&label=%F0%9F%93%A5%20downloads"></a>&nbsp;
-		<a href="https://github.com/kh4f/alarmd/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/github/license/kh4f/alarmd?style=flat-square&labelColor=F70042&color=EED6FF&label=%F0%9F%9B%A1%EF%B8%8F%20license"></a>
-	</p>
-	<b>
-		<a href="#-overview">Overview</a>&nbsp; •&nbsp;
-		<a href="#-install">Install</a>&nbsp; •&nbsp;
-		<a href="#%EF%B8%8F-usage">Usage</a>
-	</b>
-	<br><br>
-    <img alt="demo" src="https://raw.githubusercontent.com/kh4f/alarmd/refs/heads/assets/demo.png">
-</div>
+# 🚨 Alarmd
+
+[![release](https://img.shields.io/github/v/tag/kh4f/alarmd?style=flat-square&label=%F0%9F%8F%B7%EF%B8%8F%20release&labelColor=FF0A3B&color=F0DBFF)](https://github.com/kh4f/alarmd/releases)&nbsp;
+[![downloads](https://img.shields.io/github/downloads/kh4f/alarmd/total?style=flat-square&label=%F0%9F%93%A5%20downloads&labelColor=FF0A3B&color=F0DBFF)](https://github.com/kh4f/alarmd/releases)&nbsp;
+[![license](https://img.shields.io/github/license/kh4f/alarmd?style=flat-square&label=%F0%9F%9B%A1%EF%B8%8F%20license&labelColor=FF0A3B&color=F0DBFF)](https://github.com/kh4f/alarmd/blob/main/LICENSE)
+
+![demo](https://raw.githubusercontent.com/kh4f/alarmd/refs/heads/assets/demo.png)
 
 ## 👀 Overview
 
