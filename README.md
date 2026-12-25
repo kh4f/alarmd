@@ -19,7 +19,7 @@
 ## 🕹️ Usage
 
 Run `Alarmd.exe` to open the interactive menu:
-- **Run daemon** — start background monitoring (checks every 10s)
+- **Run daemon** — start background monitoring (checks every 10 seconds)
 - **Set threshold** — change the temperature (°C) that triggers alerts
 - **Enable autostart** — launch the daemon automatically on Windows startup
 
