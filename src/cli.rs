@@ -62,6 +62,9 @@ pub fn run() -> AnyResult {
                 match read_choice()?.parse::<u32>() {
                     Ok(val) => {
                         cfg.set_threshold(val)?;
+                        if daemon_running {
+                            daemon::send_message(daemon::RECHECK_COMMAND)?;
+                        }
                         feedback(&format!("Threshold set to {val}°C"))?;
                     }
                     Err(_) => {

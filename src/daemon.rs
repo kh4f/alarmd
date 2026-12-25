@@ -27,6 +27,7 @@ use crate::{AnyResult, adlx, config};
 
 pub const DAEMON_FLAG: &str = "--daemon";
 pub const STOP_COMMAND: &str = "STOP";
+pub const RECHECK_COMMAND: &str = "RECHECK";
 const PIPE_NAME: PCWSTR = w!(r"\\.\pipe\alarmd");
 
 pub fn run() -> AnyResult {
@@ -58,6 +59,10 @@ pub fn run() -> AnyResult {
 
         if message == STOP_COMMAND {
             break;
+        }
+
+        if message == RECHECK_COMMAND {
+            monitor.thread().unpark();
         }
     }
 
