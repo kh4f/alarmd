@@ -1,5 +1,15 @@
 # Changelog
 
+## v5.0.0
+
+### 🚨 BREAKING CHANGES
+- **Renamed app to Alarmd**: the executable is now `Alarmd.exe`, the release archive contains an `Alarmd/` folder, and the named pipe and autostart registry value use `Alarmd`. Re-enable autostart in the new version if it was enabled previously. [🡥](https://github.com/kh4f/alarmd/commit/3dd6587)
+
+### ✨ Features
+- **Immediate threshold recheck**: changing the threshold now wakes a running daemon and rechecks the GPU temperature right away instead of waiting up to 10 seconds. [🡥](https://github.com/kh4f/alarmd/commit/e448744)
+
+**<sub>2026-12-25&ensp;•&ensp;[Diff](https://github.com/kh4f/alarmd/compare/v4.0.4...v5.0.0)</sub>**
+
 ## v4.0.4
 
 ### 🎨 Style
