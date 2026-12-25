@@ -12,8 +12,8 @@
 
 ## 📥 Install
 
-1. Download and extract the [latest release](https://github.com/kh4f/alarmd/releases) `.zip`
-2. Move the `Alarmd` folder to your preferred location (e.g., `C:/Program Files/`)
+1. Download and extract the [latest release](https://github.com/kh4f/alarmd/releases)
+2. Move the `Alarmd` folder to your preferred location
 3. Create a shortcut for `Alarmd.exe` or pin it to the Start menu for faster access
 
 ## 🕹️ Usage
