@@ -4,7 +4,7 @@
 [![downloads](https://img.shields.io/github/downloads/kh4f/alarmd/total?style=flat-square&label=%F0%9F%93%A5%20downloads&labelColor=FF0A3B&color=F0DBFF)](https://github.com/kh4f/alarmd/releases)&nbsp;
 [![license](https://img.shields.io/github/license/kh4f/alarmd?style=flat-square&label=%F0%9F%9B%A1%EF%B8%8F%20license&labelColor=FF0A3B&color=F0DBFF)](https://github.com/kh4f/alarmd/blob/main/LICENSE)
 
-![demo](https://raw.githubusercontent.com/kh4f/alarmd/refs/heads/assets/demo.png)
+![demo](https://raw.githubusercontent.com/kh4f/alarmd/refs/heads/assets/demo.avif)
 
 ## 👀 Overview
 
