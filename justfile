@@ -4,7 +4,7 @@ lint:
 
 build action="":
 	{{ if action == "kill" { "taskkill //f //im Alarmd.exe || true" } else { "" } }}
-	cargo build --release
+	cargo b -r
 
 refresh-icons:
 	taskkill //f //im explorer.exe
